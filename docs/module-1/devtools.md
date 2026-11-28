@@ -1,4 +1,5 @@
 * 🛠️ **[Шпаргалка по DevTools](docs/module-1/devtools.md)**
+# 1 модуль (3 часть)
 
 **DevTools (Developer Tools / Инструменты разработчика)** — встроенный прямо в браузер (Chrome, Edge, Firefox, Safari) набор инструментов для веб-разработчиков и тестировщиков.
 
